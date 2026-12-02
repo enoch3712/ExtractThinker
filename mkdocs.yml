@@ -52,6 +52,7 @@ nav:
           - Data: core-concepts/document-loaders/data.md
           - EasyOCR: core-concepts/document-loaders/easy_ocr.md
           - Mistral OCR: core-concepts/document-loaders/mistral-ocr.md
+          - AssetFeed OCR: core-concepts/document-loaders/assetfeed-ocr.md
       - LLM Integration:
           - Overview: core-concepts/llm-integration/index.md
           - Ollama & Large Documents: core-concepts/llm-integration/ollama.md
