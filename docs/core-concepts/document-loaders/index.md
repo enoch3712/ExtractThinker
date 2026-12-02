@@ -13,7 +13,7 @@ A loader turns a file or stream into page dictionaries for extraction. Each page
 | PDF table layouts | [Camelot or Tabula](pdf-tables.md) | Optional SDK; Tabula also needs Java |
 | Local OCR | [Tesseract](tesseract.md), [EasyOCR](easy_ocr.md) or [Docling](docling.md) | Native tools/model assets vary |
 | Images for a vision LLM | [DocumentLoaderLLMImage](llm-image.md) | Vision-capable extraction model |
-| Managed OCR/document parsing | [Azure](azure-form.md), [AWS](aws-textract.md), [Google](google-document-ai.md), [Adobe](adobe-pdf.md) or [Mistral](mistral-ocr.md) | Provider SDK and credentials |
+| Managed OCR/document parsing | [Azure](azure-form.md), [AWS](aws-textract.md), [Google](google-document-ai.md), [Adobe](adobe-pdf.md), [Mistral](mistral-ocr.md) or [AssetFeed](assetfeed-ocr.md) | Provider SDK and credentials |
 | Spreadsheets | [Spreadsheet loader](spreadsheet.md) | Optional spreadsheet dependency |
 | Office formats | [MarkItDown](markitdown.md) or [Doc2txt](doc2txt.md) | Optional parser dependency |
 | Web pages | [Web loader](web-loader.md) | Playwright browser setup |
